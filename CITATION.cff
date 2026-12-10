@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Se usar estes dados, cite assim."
+type: dataset
+title: "Observatório da náutica de recreio no Brasil 2026 — dados agregados"
+authors:
+  - name: "NanoIris"
+    website: "https://nanoiris.com"
+    email: "intelligence@nanoiris.com"
+version: "2026.12"
+date-released: 2026-12-10
+doi: "10.5281/zenodo.25045546"
+license: CC-BY-4.0
+url: "https://velejarei.com.br/nautica/observatorio"
+repository: "https://doi.org/10.5281/zenodo.25045546"
+abstract: "Aggregated tables from the 2026 Observatory of recreational boating in Brazil, by NanoIris for Velejarei: 4,937 active establishments (CNPJ) in the four activities with their own code in the federal register (boatyards, boat maintenance, boat and parts retail, boat tours), by state and by municipality (municipalities with at least 8), with density per million inhabitants (2022 IBGE Census); and Brazilian imports and exports of yachts and pleasure boats (HS 8903) and outboard engines (HS 8407.21), by year and type from 2015 to November 2026, and by country for 2025 (imports also January–November 2026), from Comex Stat. No company or personal names, no CNPJ. Data in Portuguese; licence CC BY 4.0."
+keywords:
+  - "náutica de recreio"
+  - "barcos"
+  - "lanchas"
+  - "estaleiros"
+  - "motores de popa"
+  - "Comex Stat"
+  - "importação"
+  - "Receita Federal"
+  - "IBGE"
+  - "Brasil"
+  - "open data"
